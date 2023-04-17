@@ -84,13 +84,13 @@ sequenceDiagram
     participant Client_A
     participant Server
     participant Client_B
-    Client_A ->> Server: Request timeslot
-    Server -->> Client_A: Approve timeslot
-    Client_A -) Client_B: Data
-    Client_A -) Client_B: Data
-    Client_A -) Client_B: Data
-    Client_A (- Client_B: Data
-    Client_A ->> Server: Release timeslot
+    Client_A->>Server: Request timeslot
+    Server-->>Client_A: Approve timeslot
+    Client_A-)Client_B: Data
+    Client_A-)Client_B: Data
+    Client_A-)Client_B: Data
+    Client_A(-Client_B: Data
+    Client_A->>Server: Release timeslot
 ```
 
 The server aggregates all data received. As soon as the communication is completed (timeslot released) the aggregated data will be handled by the uppernext protocol layer (TODO).
