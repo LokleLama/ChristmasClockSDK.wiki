@@ -89,7 +89,7 @@ sequenceDiagram
     ClientA-)ClientB: Data
     ClientA-)ClientB: Data
     ClientA-)ClientB: Data
-    ClientA(-ClientB: Data
+    ClientB-)ClientA: Data
     ClientA->>Server: Release timeslot
 ```
 
