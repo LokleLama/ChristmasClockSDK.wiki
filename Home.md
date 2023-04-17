@@ -81,6 +81,9 @@ Bits not used by the timeslot state can be used to broadcast data to all clients
 
 ```mermaid
 sequenceDiagram
+    participant Client A
+    participant Server
+    participant Client B
     Client A ->> Server: Request timeslot
     Server -->> Client A: Approve timeslot
     Client A -) Client B: Data
