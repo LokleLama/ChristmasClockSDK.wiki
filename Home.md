@@ -81,16 +81,16 @@ Bits not used by the timeslot state can be used to broadcast data to all clients
 
 ```mermaid
 sequenceDiagram
-    participant Client A
+    participant Client_A
     participant Server
-    participant Client B
-    Client A ->> Server: Request timeslot
-    Server -->> Client A: Approve timeslot
-    Client A -) Client B: Data
-    Client A -) Client B: Data
-    Client A -) Client B: Data
-    Client A (- Client B: Data
-    Client A ->> Server: Release timeslot
+    participant Client_B
+    Client_A ->> Server: Request timeslot
+    Server -->> Client_A: Approve timeslot
+    Client_A -) Client_B: Data
+    Client_A -) Client_B: Data
+    Client_A -) Client_B: Data
+    Client_A (- Client_B: Data
+    Client_A ->> Server: Release timeslot
 ```
 
 The server aggregates all data received. As soon as the communication is completed (timeslot released) the aggregated data will be handled by the uppernext protocol layer (TODO).
